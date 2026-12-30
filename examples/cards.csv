@@ -1,0 +1,3 @@
+name,balance,rate_monthly_percent,min_percent,min_floor
+HDFC card,60000,3.75,5,200
+SBI card,20000,3.35,5,200

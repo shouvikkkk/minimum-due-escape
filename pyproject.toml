@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "minimum-due-escape"
+version = "0.1.0"
+description = "See how long a credit-card bill takes to clear on minimum due only, and the fixed monthly payment that actually gets you out."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+
+[project.scripts]
+minimum-due-escape = "minimum_due_escape.cli:main"
+
+[tool.setuptools]
+packages = ["minimum_due_escape"]
